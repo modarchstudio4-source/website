@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "skyland",
+    "name": "Skyland",
+    "num": "01",
+    "loc": "Itki Road, Ranchi, Jharkhand",
+    "type": "Mixed-Use Development (Commercial & Residential)",
+    "spec_label": "Building Configuration",
+    "spec_value": "G+16",
+    "status": "Ongoing",
+    "cats": [
+      "architecture",
+      "commercial",
+      "residential"
+    ],
+    "cat_label": "Mixed-Use",
+    "year": "2024\u2014",
+    "desc": [
+      "A multi-storey mixed-use development combining commercial and residential functions.",
+      "The project focuses on integrated spatial planning and architectural design, bringing together diverse functional requirements within a unified building composition."
+    ],
+    "cover": 2,
+    "gallery": [
+      5,
+      6,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "slug": "dr-jssh-hospital",
+    "name": "Dr JSSH Hospital",
+    "num": "02",
+    "loc": "Ranchi, Jharkhand",
+    "type": "Healthcare / Hospital Interior",
+    "spec_label": "Project Area",
+    "spec_value": "35,000 sq. ft.",
+    "status": "Ongoing",
+    "cats": [
+      "interior",
+      "healthcare"
+    ],
+    "cat_label": "Healthcare Interior",
+    "year": "2024\u2014",
+    "desc": [
+      "A comprehensive hospital interior design project focused on functional healthcare planning, efficient spatial organisation and patient-oriented environments.",
+      "The design addresses the operational requirements of a large healthcare facility."
+    ],
+    "cover": 8,
+    "gallery": [
+      11,
+      9,
+      7,
+      2,
+      3,
+      10,
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "slug": "ginni-estate",
+    "name": "Ginni Estate",
+    "num": "03",
+    "loc": "Upper Bazaar, Ranchi, Jharkhand",
+    "type": "Commercial / Retail Development",
+    "spec_label": "Project Area",
+    "spec_value": "1,12,000 sq. ft.",
+    "status": "Ongoing",
+    "cats": [
+      "architecture",
+      "commercial"
+    ],
+    "cat_label": "Commercial",
+    "year": "2024\u2014",
+    "desc": [
+      "A large-scale commercial mall development designed to accommodate diverse retail and commercial activities.",
+      "The architectural approach focuses on spatial organisation, building aesthetics and the overall identity of the development."
+    ],
+    "cover": 2,
+    "gallery": [
+      1
+    ]
+  },
+  {
+    "slug": "mumbai-commercial",
+    "name": "Mumbai Commercial",
+    "num": "04",
+    "loc": "Santa Cruz, Mumbai, Maharashtra",
+    "type": "Commercial Architecture / Facade Design",
+    "spec_label": "Building Configuration",
+    "spec_value": "G+8",
+    "status": "Ongoing",
+    "cats": [
+      "architecture",
+      "commercial"
+    ],
+    "cat_label": "Commercial / Facade",
+    "year": "2024\u2014",
+    "desc": [
+      "A commercial building facade design project exploring contemporary architectural expression, facade composition and material articulation.",
+      "The design aims to establish a distinctive visual identity for the building."
+    ],
+    "cover": 2,
+    "gallery": [
+      1
+    ]
+  },
+  {
+    "slug": "green-view-heights",
+    "name": "Green View Heights",
+    "num": "05",
+    "loc": "Bariatu, Ranchi, Jharkhand",
+    "type": "Residential Interior Design",
+    "spec_label": "Project Area",
+    "spec_value": "3,200 sq. ft.",
+    "status": "Completed",
+    "cats": [
+      "interior",
+      "residential"
+    ],
+    "cat_label": "Residential Interior",
+    "year": "2024",
+    "desc": [
+      "A residential interior design project centred on contemporary aesthetics, functional spatial planning and thoughtful material selection.",
+      "The design brings together interior detailing and spatial functionality to create a cohesive residential environment."
+    ],
+    "cover": 2,
+    "gallery": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "slug": "tiles-showroom",
+    "name": "Tiles Showroom",
+    "num": "06",
+    "loc": "Harmu Road, Ranchi, Jharkhand",
+    "type": "Commercial / Retail Interior",
+    "spec_label": "Project Area",
+    "spec_value": "6,000 sq. ft.",
+    "status": "Ongoing",
+    "cats": [
+      "interior",
+      "commercial"
+    ],
+    "cat_label": "Retail Interior",
+    "year": "2024\u2014",
+    "desc": [
+      "A commercial showroom interior designed around product presentation, customer circulation and retail functionality.",
+      "The spatial arrangement focuses on creating an organised and engaging environment for displaying tile and sanitaryware collections."
+    ],
+    "cover": 1,
+    "gallery": [
+      2,
+      5,
+      3,
+      7,
+      6,
+      4
+    ]
+  },
+  {
+    "slug": "flora-hospital",
+    "name": "Flora Hospital",
+    "num": "07",
+    "loc": "Plaza Chowk, Ranchi, Jharkhand",
+    "type": "Healthcare / Hospital Interior",
+    "spec_label": "Project Area",
+    "spec_value": "2,900 sq. ft.",
+    "status": "Completed",
+    "cats": [
+      "interior",
+      "healthcare"
+    ],
+    "cat_label": "Healthcare Interior",
+    "year": "2024",
+    "desc": [
+      "A healthcare interior design project focused on functional planning, patient comfort and efficient utilisation of space.",
+      "The design balances clinical requirements with a welcoming and thoughtfully organised interior environment."
+    ],
+    "cover": 1,
+    "gallery": [
+      5,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "slug": "aanadam",
+    "name": "Aanadam",
+    "num": "08",
+    "loc": "Kanke Road, Ranchi, Jharkhand",
+    "type": "Interior Design",
+    "spec_label": "Project Area",
+    "spec_value": "2,200 sq. ft.",
+    "status": "Completed",
+    "cats": [
+      "interior",
+      "residential"
+    ],
+    "cat_label": "Interior Design",
+    "year": "2024",
+    "desc": [
+      "An interior design project exploring contemporary spatial planning, material palettes and interior detailing.",
+      "The design approach focuses on creating a cohesive and functional environment through considered material and spatial choices."
+    ],
+    "cover": 1,
+    "gallery": [
+      2,
+      7,
+      3,
+      6,
+      4,
+      5
+    ]
+  }
+]

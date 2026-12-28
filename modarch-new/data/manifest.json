@@ -1,0 +1,509 @@
+{
+  "skyland": {
+    "name": "Skyland",
+    "folder": "01 Skyland Architectural",
+    "images": [
+      {
+        "src": "SKYLAND 1.jpeg",
+        "file": "skyland-01.webp",
+        "file_m": "skyland-01-m.webp",
+        "w": 1280,
+        "h": 640,
+        "ar": 2.0,
+        "orient": "landscape"
+      },
+      {
+        "src": "SKYLAND 2.jpeg",
+        "file": "skyland-02.webp",
+        "file_m": "skyland-02-m.webp",
+        "w": 1250,
+        "h": 704,
+        "ar": 1.776,
+        "orient": "landscape"
+      },
+      {
+        "src": "SKYLAND 3.jpeg",
+        "file": "skyland-03.webp",
+        "file_m": "skyland-03-m.webp",
+        "w": 1250,
+        "h": 704,
+        "ar": 1.776,
+        "orient": "landscape"
+      },
+      {
+        "src": "SKYLAND 4.jpeg",
+        "file": "skyland-04.webp",
+        "file_m": "skyland-04-m.webp",
+        "w": 1280,
+        "h": 720,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "SKYLAND 5.jpg",
+        "file": "skyland-05.webp",
+        "file_m": "skyland-05-m.webp",
+        "w": 4771,
+        "h": 2697,
+        "ar": 1.769,
+        "orient": "landscape"
+      },
+      {
+        "src": "SKYLAND 6.jpg",
+        "file": "skyland-06.webp",
+        "file_m": "skyland-06-m.webp",
+        "w": 4795,
+        "h": 2678,
+        "ar": 1.791,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "dr-jssh-hospital": {
+    "name": "Dr JSSH Hospital",
+    "folder": "02 Dr JSSH Ranchi Hospital Interior",
+    "images": [
+      {
+        "src": "Emergency.png",
+        "file": "dr-jssh-hospital-01.webp",
+        "file_m": "dr-jssh-hospital-01-m.webp",
+        "w": 960,
+        "h": 540,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "I.C.U-2.png",
+        "file": "dr-jssh-hospital-02.webp",
+        "file_m": "dr-jssh-hospital-02-m.webp",
+        "w": 1586,
+        "h": 992,
+        "ar": 1.599,
+        "orient": "landscape"
+      },
+      {
+        "src": "I.C.U-3.png",
+        "file": "dr-jssh-hospital-03.webp",
+        "file_m": "dr-jssh-hospital-03-m.webp",
+        "w": 1587,
+        "h": 991,
+        "ar": 1.601,
+        "orient": "landscape"
+      },
+      {
+        "src": "M.C.U-1.jpg",
+        "file": "dr-jssh-hospital-04.webp",
+        "file_m": "dr-jssh-hospital-04-m.webp",
+        "w": 1600,
+        "h": 1600,
+        "ar": 1.0,
+        "orient": "square"
+      },
+      {
+        "src": "M.C.U-2.jpg",
+        "file": "dr-jssh-hospital-05.webp",
+        "file_m": "dr-jssh-hospital-05-m.webp",
+        "w": 1600,
+        "h": 1200,
+        "ar": 1.333,
+        "orient": "landscape"
+      },
+      {
+        "src": "M.C.U-3.jpg",
+        "file": "dr-jssh-hospital-06.webp",
+        "file_m": "dr-jssh-hospital-06-m.webp",
+        "w": 1600,
+        "h": 1600,
+        "ar": 1.0,
+        "orient": "square"
+      },
+      {
+        "src": "OPD Room.jpg",
+        "file": "dr-jssh-hospital-07.webp",
+        "file_m": "dr-jssh-hospital-07-m.webp",
+        "w": 2933,
+        "h": 1650,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "opd.png",
+        "file": "dr-jssh-hospital-08.webp",
+        "file_m": "dr-jssh-hospital-08-m.webp",
+        "w": 960,
+        "h": 540,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Reception.png",
+        "file": "dr-jssh-hospital-09.webp",
+        "file_m": "dr-jssh-hospital-09-m.webp",
+        "w": 960,
+        "h": 540,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Vitals.png",
+        "file": "dr-jssh-hospital-10.webp",
+        "file_m": "dr-jssh-hospital-10-m.webp",
+        "w": 960,
+        "h": 540,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Waiting area.png",
+        "file": "dr-jssh-hospital-11.webp",
+        "file_m": "dr-jssh-hospital-11-m.webp",
+        "w": 960,
+        "h": 540,
+        "ar": 1.778,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "ginni-estate": {
+    "name": "Ginni Estate",
+    "folder": "03 Ginni Estate Architectural",
+    "images": [
+      {
+        "src": "Ginni Estate 1.jpeg",
+        "file": "ginni-estate-01.webp",
+        "file_m": "ginni-estate-01-m.webp",
+        "w": 1280,
+        "h": 720,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Ginni Estate 2.jpeg",
+        "file": "ginni-estate-02.webp",
+        "file_m": "ginni-estate-02-m.webp",
+        "w": 1280,
+        "h": 720,
+        "ar": 1.778,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "mumbai-commercial": {
+    "name": "Mumbai Commercial",
+    "folder": "04 Mumbai Commercial Architectural Facade Design",
+    "images": [
+      {
+        "src": "Santa Cruz  (1).jpg",
+        "file": "mumbai-commercial-01.webp",
+        "file_m": "mumbai-commercial-01-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "Santa Cruz  (2).jpg",
+        "file": "mumbai-commercial-02.webp",
+        "file_m": "mumbai-commercial-02-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "green-view-heights": {
+    "name": "Green View Heights",
+    "folder": "05 Green View Heights Interior",
+    "images": [
+      {
+        "src": "GVH  (1).jpeg",
+        "file": "green-view-heights-01.webp",
+        "file_m": "green-view-heights-01-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (2).jpeg",
+        "file": "green-view-heights-02.webp",
+        "file_m": "green-view-heights-02-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (3).jpeg",
+        "file": "green-view-heights-03.webp",
+        "file_m": "green-view-heights-03-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (4).jpeg",
+        "file": "green-view-heights-04.webp",
+        "file_m": "green-view-heights-04-m.webp",
+        "w": 1223,
+        "h": 768,
+        "ar": 1.592,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (5).jpeg",
+        "file": "green-view-heights-05.webp",
+        "file_m": "green-view-heights-05-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (6).jpeg",
+        "file": "green-view-heights-06.webp",
+        "file_m": "green-view-heights-06-m.webp",
+        "w": 1200,
+        "h": 753,
+        "ar": 1.594,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (8).jpeg",
+        "file": "green-view-heights-07.webp",
+        "file_m": "green-view-heights-07-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (9).jpeg",
+        "file": "green-view-heights-08.webp",
+        "file_m": "green-view-heights-08-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (10).jpeg",
+        "file": "green-view-heights-09.webp",
+        "file_m": "green-view-heights-09-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (11).jpeg",
+        "file": "green-view-heights-10.webp",
+        "file_m": "green-view-heights-10-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "GVH  (13).jpeg",
+        "file": "green-view-heights-11.webp",
+        "file_m": "green-view-heights-11-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "tiles-showroom": {
+    "name": "Tiles Showroom",
+    "folder": "06 Tiles Showroom Interior",
+    "images": [
+      {
+        "src": "TS 1.png",
+        "file": "tiles-showroom-01.webp",
+        "file_m": "tiles-showroom-01-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 2.png",
+        "file": "tiles-showroom-02.webp",
+        "file_m": "tiles-showroom-02-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 3.png",
+        "file": "tiles-showroom-03.webp",
+        "file_m": "tiles-showroom-03-m.webp",
+        "w": 1671,
+        "h": 941,
+        "ar": 1.776,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 4.jpg",
+        "file": "tiles-showroom-04.webp",
+        "file_m": "tiles-showroom-04-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 5.png",
+        "file": "tiles-showroom-05.webp",
+        "file_m": "tiles-showroom-05-m.webp",
+        "w": 1671,
+        "h": 941,
+        "ar": 1.776,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 6.png",
+        "file": "tiles-showroom-06.webp",
+        "file_m": "tiles-showroom-06-m.webp",
+        "w": 1376,
+        "h": 768,
+        "ar": 1.792,
+        "orient": "landscape"
+      },
+      {
+        "src": "TS 7.png",
+        "file": "tiles-showroom-07.webp",
+        "file_m": "tiles-showroom-07-m.webp",
+        "w": 1671,
+        "h": 941,
+        "ar": 1.776,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "flora-hospital": {
+    "name": "Flora Hospital",
+    "folder": "07 Flora Hospital Interior",
+    "images": [
+      {
+        "src": "Flora 1.png",
+        "file": "flora-hospital-01.webp",
+        "file_m": "flora-hospital-01-m.webp",
+        "w": 1920,
+        "h": 1080,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Flora 2.png",
+        "file": "flora-hospital-02.webp",
+        "file_m": "flora-hospital-02-m.webp",
+        "w": 1920,
+        "h": 1080,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Flora 3.png",
+        "file": "flora-hospital-03.webp",
+        "file_m": "flora-hospital-03-m.webp",
+        "w": 1920,
+        "h": 1080,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Flora 4.png",
+        "file": "flora-hospital-04.webp",
+        "file_m": "flora-hospital-04-m.webp",
+        "w": 1920,
+        "h": 1080,
+        "ar": 1.778,
+        "orient": "landscape"
+      },
+      {
+        "src": "Flora 5.png",
+        "file": "flora-hospital-05.webp",
+        "file_m": "flora-hospital-05-m.webp",
+        "w": 1920,
+        "h": 1080,
+        "ar": 1.778,
+        "orient": "landscape"
+      }
+    ]
+  },
+  "aanadam": {
+    "name": "Aanadam",
+    "folder": "08 Aanadam Interiors",
+    "images": [
+      {
+        "src": "AA  (1).png",
+        "file": "aanadam-01.webp",
+        "file_m": "aanadam-01-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (2).png",
+        "file": "aanadam-02.webp",
+        "file_m": "aanadam-02-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (3).png",
+        "file": "aanadam-03.webp",
+        "file_m": "aanadam-03-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (4).png",
+        "file": "aanadam-04.webp",
+        "file_m": "aanadam-04-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (5).png",
+        "file": "aanadam-05.webp",
+        "file_m": "aanadam-05-m.webp",
+        "w": 1474,
+        "h": 875,
+        "ar": 1.685,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (6).png",
+        "file": "aanadam-06.webp",
+        "file_m": "aanadam-06-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      },
+      {
+        "src": "AA  (7).png",
+        "file": "aanadam-07.webp",
+        "file_m": "aanadam-07-m.webp",
+        "w": 1672,
+        "h": 941,
+        "ar": 1.777,
+        "orient": "landscape"
+      }
+    ]
+  }
+}

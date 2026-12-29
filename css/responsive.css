@@ -1,0 +1,75 @@
+/* ============================================================
+   MODARCH STUDIO — Responsive (responsive.css)
+   Desktop-first refinements for laptop / tablet / mobile.
+   ============================================================ */
+
+/* ---- Laptop ---- */
+@media (max-width:1280px){
+  :root{--maxw:1280px}
+}
+
+/* ---- Tablet landscape / small laptop ---- */
+@media (max-width:1024px){
+  :root{--header-h:76px}
+  .hero__title{max-width:18ch}
+  .works--offset .pcard:nth-child(2n){transform:none}
+}
+
+/* ---- Tablet portrait: switch to overlay nav ---- */
+@media (max-width:900px){
+  .nav{display:none}
+  .menu-toggle{display:inline-flex}
+  .intro-grid{grid-template-columns:1fr}
+  .proj-intro{grid-template-columns:1fr}
+}
+
+/* ---- Mobile ---- */
+@media (max-width:760px){
+  :root{--section:clamp(3.5rem,14vw,5.5rem);--header-h:64px}
+  body{font-size:1rem}
+  .site-header{padding-block:1.05rem}
+  .hero{height:92svh}
+  .hero__meta{gap:1.4rem}
+  .hero__meta div{min-width:40%}
+  .works{grid-template-columns:1fr;gap:3rem}
+  .pcard--wide .pcard__media,.pcard--tall .pcard__media{aspect-ratio:4/3}
+  .work-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:2rem}
+  .gallery{gap:.8rem}
+  .pager a .t{font-size:1.3rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > *:first-child{grid-column:1/-1}
+  .nav-overlay__inner{padding-block:2rem}
+  .nav-menu a{font-size:clamp(2.3rem,13vw,3.6rem)}
+  .brand small{display:none}
+  .hero__index{display:none}
+  .spec__row dd{max-width:62%}
+}
+
+/* ---- Small phones ---- */
+@media (max-width:420px){
+  :root{--pad:1.15rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero__meta div{min-width:100%}
+  .filters{gap:.4rem}
+  .filter{padding:.6em 1em;font-size:.72rem}
+  .pager{grid-template-columns:1fr}
+  .pager a.next{border-left:0;border-top:1px solid var(--line)}
+}
+
+/* ---- Touch devices: no hover zoom lock, bigger targets ---- */
+@media (hover:none){
+  .pcard:hover .pcard__media img{transform:none}
+  .pcard .view{display:none}
+  .nav a,.filter,.btn{-webkit-tap-highlight-color:transparent}
+}
+
+/* ---- Landscape short screens ---- */
+@media (max-height:520px) and (orientation:landscape){
+  .hero{height:auto;min-height:100svh;padding-top:var(--header-h)}
+}
+
+/* ---- Reduce heavy blur on low-end ---- */
+@media (max-width:760px){
+  .site-header.is-solid{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+}
